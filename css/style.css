@@ -55,7 +55,7 @@ button:hover {
     color: white;
     margin: 1rem auto;
     padding: 0.5rem 1rem;
-    width: clamp(500px, 80%, 1000px);
+    width: clamp(300px, 80%, 1000px);
     border: none;
     border-radius: 0.5rem;
     position: relative;
@@ -503,8 +503,8 @@ main {
 
 /* 施設紹介ページ */
 .labo-section {
-    background-color: #111;
-    color: white;
+    background-color: #f2f2f2;
+    color: #171717;
     padding: 12rem 0;
 }
 /* laboのセクションヘッダー部分 */
@@ -561,7 +561,7 @@ main {
 
 /* マップのやつ */
 .map {
-    margin: clamp(1rem, 2vw, 3rem) auto 2rem;
+    margin: clamp(1rem, 2vw, 3rem) auto 0;
 }
 .map-frame {
     height: clamp(180px, 30vh, 700px);
