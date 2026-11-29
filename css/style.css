@@ -49,6 +49,25 @@ button:hover {
     padding: 2rem 0;
 }
 
+/* 内部リンクボタン */
+.internal-link-button {
+    background-color: #171717;
+    color: white;
+    margin: 1rem auto;
+    padding: 0.5rem 1rem;
+    width: clamp(500px, 80%, 1000px);
+    border: none;
+    border-radius: 0.5rem;
+    position: relative;
+}
+.internal-link-button span {
+    font-size: 1.2rem;
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
 /* 各セクションのwidth調整 */
 main {
     width: 100%;
