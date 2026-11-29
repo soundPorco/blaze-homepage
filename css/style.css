@@ -512,7 +512,7 @@ main {
 .labo-outline-container {
     display: flex;
     flex-direction: column;
-    padding: 0% 10%;
+    padding: 0% clamp(3rem, 10vw, 18%);
 }
 
 .labo-outline-item {
@@ -538,6 +538,17 @@ main {
     font-size: clamp(2rem, 4vw, 2.5rem);
     object-fit: contain;
     padding: 0 1rem;
+}
+
+/* マップのやつ */
+.map {
+    margin: clamp(1rem, 2vw, 3rem) auto 2rem;
+}
+.map-frame {
+    height: clamp(180px, 30vh, 700px);
+    width: clamp(280px, 60vw, 700px);
+    border: solid #ccc 1px;
+    border-radius: 0.5rem;
 }
 
 /* ------------------------------------
@@ -648,35 +659,6 @@ main {
 } */
 
 /* マップのやつ */
-/* .map {
-    grid-column: 1/3;
-    grid-row: 4/7;
-    border: 0;
-    border-radius: 1rem;
-    padding: 1.5rem;
-    background-color: whitesmoke;
-    color: #111;
-}
-.map-title {
-    font-size: 2.5rem;
-    font-family: "Oswald", sans-serif;
-    font-weight: bold;
-    margin: 0.5rem 0 1rem 0;
-}
-.map-description {
-    margin-bottom: 1rem;
-    text-align: left;
-    width: clamp(300px, 80%, 800px);
-    margin-left: auto;
-    margin-right: auto;
-    line-height: 1.5;
-}
-.map-frame {
-    height: 75%;
-    width: clamp(300px, 90%, 1000px);
-    border: solid #ccc 1px;
-    border-radius: 1rem;
-} */
 
 /* -------------------------
 パートナー企業・団体のご紹介
@@ -1418,7 +1400,7 @@ main {
 
     /* ラボ紹介セクションについて */
     /* gridの組み替え部分 */
-    .labo-header {
+    /* .labo-header {
         font-size: 2.5rem;
     }
     .labo-container {
@@ -1441,18 +1423,11 @@ main {
         grid-column: 1/3;
         grid-row: 3/6;
         padding: 2rem;
-    }
-    .map {
-        grid-column: 1/3;
-        grid-row: 6/10;
-    }
-    .map-description {
-        text-align: left;
-        padding: 0 1rem;
-    }
+    } */
+
     /* gridの組み替え部分終了 */
 
-    .outline-headers {
+    /* .outline-headers {
         margin-bottom: 1rem;
     }
     .outline-header {
@@ -1471,16 +1446,7 @@ main {
     }
     .labo-text ul li {
         margin-bottom: 0.3rem;
-    }
-    .map {
-        padding: 1.5rem;
-    }
-    .map-frame {
-        height: 60%;
-    }
-    .map-description {
-        font-size: 0.9rem;
-    }
+    } */
 
     /* laboセクションについて終了 */
     /* classセクションについて */
