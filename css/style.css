@@ -506,6 +506,44 @@ main {
     text-align: center;
 }
 
+/* ------------------------------------
+【リニューアル】
+------------------------------------ */
+.labo-outline-container {
+    display: flex;
+    flex-direction: column;
+    padding: 0% 10%;
+}
+
+.labo-outline-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: clamp(1rem, 2vw, 2.5rem);
+    text-align: left;
+    padding: clamp(1rem, 2vw, 2rem) clamp(1rem, 5vw, 5rem);
+    border-bottom: 1px solid #7f7f7f;
+}
+.labo-outline-item h3 {
+    font-size: clamp(1rem, 2vw, 1.5rem);
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+.labo-outline-item p {
+    font-size: clamp(0.6rem, 1.5vw, 1.2rem);
+    margin: 0;
+}
+
+.labo-outline-icon {
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    object-fit: contain;
+    padding: 0 1rem;
+}
+
+/* ------------------------------------
+【リニューアル】
+------------------------------------ */
+
 /* outlineのセクションヘッダー部分 */
 /* .outline-header {
     color: #111;
