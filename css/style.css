@@ -935,20 +935,23 @@ main {
 }
 
 /* 練習時間について */
-.time-container {
+/* .time-container {
     padding: 0 0 5rem;
     position: relative;
     z-index: 2;
-}
-.time-main,
+} */
+/* .time-main,
 .tuition-main {
     background-color: white;
     border-radius: 3rem;
     width: clamp(100px, 90%, 1200px);
     margin: 2rem auto;
     padding: 3rem 2rem;
-}
+} */
 
+/* ------------------------------------
+【リニューアル】
+------------------------------------ */
 /* テーブルのスタイル */
 .time-table-container {
     overflow-x: auto;
@@ -999,6 +1002,9 @@ main {
     margin-top: 0.5rem;
     display: none;
 }
+/* ------------------------------------
+【リニューアル】
+------------------------------------ */
 
 /* 月会費、諸費用について */
 .tuition-container {
