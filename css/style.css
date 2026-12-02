@@ -68,6 +68,23 @@ button:hover {
     transform: translateY(-50%);
 }
 
+/* セクションのヘッダーデザイン */
+.section-headers {
+    border-left: #171717 3px solid;
+    padding-left: 1rem;
+}
+.section-header {
+    font-family: "Oswald", sans-serif;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #171717;
+}
+.section-sub-header {
+    font-weight: bold;
+    margin: 0 0 0 0.5rem;
+    color: #171717;
+}
+
 /* 各セクションのwidth調整 */
 main {
     width: 100%;
@@ -951,6 +968,12 @@ main {
 /* ------------------------------------
 【リニューアル】
 ------------------------------------ */
+
+.information-section {
+    background-color: #f2f2f2;
+    padding: 0% clamp(3rem, 10vw, 18%);
+}
+
 /* テーブルのスタイル */
 .time-table-container {
     overflow-x: auto;
@@ -958,7 +981,7 @@ main {
 }
 .time-table {
     border-collapse: collapse;
-    width: clamp(900px, 90%, 1000px);
+    width: clamp(650px, 80%, 800px);
     margin: 20px auto;
     font-size: 1rem;
     text-align: center;
@@ -1004,11 +1027,6 @@ main {
 /* ------------------------------------
 【リニューアル】
 ------------------------------------ */
-
-.information-section {
-    background-color: #f2f2f2;
-    padding: 5rem 0 8rem;
-}
 
 /* 月会費、諸費用について */
 .tuition-container {
