@@ -1024,6 +1024,29 @@ main {
     margin-top: 0.5rem;
     display: none;
 }
+/* 料金表について */
+.tuition-plan {
+    padding: 2rem 3rem;
+    border: #dddddd 1px solid;
+    border-radius: 1rem;
+    background-color: white;
+}
+.tuition-plan-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: #ccc 1px solid;
+}
+.tuition-plan-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+.tuition-plan-price {
+    font-weight: bold;
+}
+
 /* ------------------------------------
 【リニューアル】
 ------------------------------------ */
