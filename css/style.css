@@ -971,7 +971,7 @@ main {
 
 .information-section {
     background-color: #f2f2f2;
-    padding: 0% clamp(3rem, 10vw, 18%);
+    padding: 3rem clamp(3rem, 10vw, 18%);
 }
 
 /* テーブルのスタイル */
@@ -982,7 +982,7 @@ main {
 .time-table {
     border-collapse: collapse;
     width: clamp(650px, 80%, 800px);
-    margin: 20px auto;
+    margin: 20px auto 8px;
     font-size: 1rem;
     text-align: center;
     border: 1px solid gray;
@@ -1024,25 +1024,41 @@ main {
     margin-top: 0.5rem;
     display: none;
 }
+
 /* 料金表について */
+.tuition-plan-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 0 5%;
+    margin: 2rem auto 0;
+}
 .tuition-plan {
-    padding: 2rem 3rem;
+    width: clamp(300px, 80%, 800px);
+    padding: clamp(1rem, 5%, 2rem) clamp(1rem, 5%, 2rem);
     border: #dddddd 1px solid;
     border-radius: 1rem;
     background-color: white;
-    margin-bottom: 1rem;
 }
 .tuition-plan-title {
-    font-size: 1.2rem;
+    font-size: clamp(1rem, 3%, 1.2rem);
     font-weight: bold;
-    margin-bottom: 1rem;
-    padding-bottom: 1rem;
+    margin-bottom: clamp(0.5rem, 3%, 1rem);
+    padding-bottom: clamp(0.5rem, 2%, 1rem);
     border-bottom: #ccc 1px solid;
 }
 .tuition-plan-item {
     display: flex;
     justify-content: space-between;
     margin-bottom: 0.5rem;
+    font-size: clamp(0.9rem, 2%, 1rem);
+}
+.tuition-plan small {
+    display: block;
+    font-size: clamp(0.8rem, 1.5%, 1rem);
+    line-height: 1.3;
+    color: red;
 }
 .tuition-plan-price {
     font-weight: bold;
