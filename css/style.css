@@ -747,21 +747,10 @@ main {
 .class-section {
     background-color: #f2f2f2;
     padding: 0 0 8rem;
-    z-index: 2;
 }
-/* クラス冒頭の三角について */
-.class-introduction {
-    background-color: rgb(0, 100, 170);
-    color: #f2f2f2;
-    padding-bottom: 120px;
-    position: relative;
-    border: none;
-}
-
-/* 三角について終了 */
 
 /* classのセクションヘッダー部分 */
-.class-header {
+/* .class-header {
     font-family: "Oswald", sans-serif;
     font-size: 3rem;
     text-align: center;
@@ -777,11 +766,11 @@ main {
 .class-main {
     padding: 5rem 2rem 0;
     border: none;
-}
+} */
 
 /* アコーディオンタイプのcss */
 
-.accordion-container {
+/* .accordion-container {
     margin-top: 2rem;
     display: flex;
     flex-direction: column;
@@ -855,9 +844,9 @@ main {
     margin-top: 1rem;
     padding: 0.5rem 1rem;
     border-radius: 3rem;
-}
+} */
 /* こんな人におすすめ */
-.recomend {
+/* .recomend {
     background-color: gainsboro;
     border-radius: 1rem;
     border: none;
@@ -896,9 +885,9 @@ main {
 }
 .accordion-class-overview {
     margin-bottom: 1.5rem;
-}
+} */
 /* 今後開設予定のクラスについて */
-.upcoming {
+/* .upcoming {
     text-align: center;
     margin-top: 5rem;
 }
@@ -916,7 +905,7 @@ main {
     font-size: 0.8rem;
     color: red;
     text-align: center;
-}
+} */
 /* クラス紹介終了 */
 
 /* .time&tuition-sectionについて  */
