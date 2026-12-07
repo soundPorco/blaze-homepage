@@ -698,15 +698,15 @@ main {
 パートナー企業・団体のご紹介
 ------------------------- */
 
-.partner-section {
+/* .partner-section {
     background-color: white;
     padding: 0 0 8rem;
     margin: -3rem 0;
     z-index: 1;
-}
+} */
 
 /* パートナー企業・団体のご紹介のセクションヘッダー部分 */
-.partner-header {
+/* .partner-header {
     font-family: "Oswald", sans-serif;
     font-size: 3rem;
     text-align: center;
@@ -740,7 +740,7 @@ main {
 }
 .partner-name {
     font-size: clamp(0.8rem, 2vw, 1.2rem);
-}
+} */
 
 /* クラス紹介 */
 
