@@ -1310,25 +1310,25 @@ main {
 .footer-menu-container span {
     color: goldenrod;
 }
+/* SNSリンク */
+.footer-sns {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+.footer-sns a {
+    display: inline-flex;
+    text-decoration: none;
+    line-height: 0;
+}
+.footer-sns img {
+    display: block;
+}
 
 /* ーーーーーーーーーーーーー
 リニューアル後
 ーーーーーーーーーーーーーー */
-
-.footer-container a:hover {
-    transition: all 0.3s ease;
-    color: goldenrod;
-}
-
-.sns-icon {
-    width: 1.2rem;
-    height: 1.2rem;
-    margin-right: 0.4rem;
-}
-.sns-icon-link {
-    font-weight: 800;
-    fill: goldenrod;
-}
 
 /* 最後のコピーライト部分 */
 .copy {
