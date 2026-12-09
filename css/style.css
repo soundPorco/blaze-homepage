@@ -24,16 +24,16 @@ button:hover {
     filter: brightness(120%);
     transition: 0.3s;
 }
-.curved-top {
+/* .curved-top {
     position: relative;
     border-top-left-radius: 50% 40px;
     border-top-right-radius: 50% 40px;
-}
-.curved-bottom {
+} */
+/* .curved-bottom {
     position: relative;
     border-bottom-left-radius: 50% 15px;
     border-bottom-right-radius: 50% 15px;
-}
+} */
 /* aタグで飛ぶ際の位置調整用 */
 .space {
     height: 100px;
@@ -1262,13 +1262,55 @@ main {
 }
 /* newsについて終了 */
 
-/* footerのCSS */
+/* ーーーーーーーーーーーーー
+リニューアル後
+ーーーーーーーーーーーーーー */
+/* footer全体のデザインについて
+（最下部のコピーライトは除く） */
 .footer-container {
     padding: 3rem 5rem 2rem;
     color: white;
-    margin-top: -100px;
     background-color: rgb(0, 100, 170);
 }
+/* 内部リンクについて */
+.footer-menu-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+}
+.footer-menu-container a {
+    color: inherit;
+    /* 親要素と同じ色にする（または任意の色に変更） */
+    text-decoration: none;
+    /*下線をなくす */
+    display: flex;
+    align-items: start;
+}
+/* 内部リンクのテキスト部分について */
+.footer-menu-text {
+    text-align: left;
+    /* line-height: 1.5; */
+}
+.footer-menu-text h4 {
+    font-family: sans-serif;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+.footer-menu-text p {
+    font-size: 1rem;
+    font-family: "Oswald", sans-serif;
+    letter-spacing: 2px;
+    color: #ccc;
+    margin-left: 5px;
+}
+.footer-menu-container span {
+    color: goldenrod;
+}
+
+/* ーーーーーーーーーーーーー
+リニューアル後
+ーーーーーーーーーーーーーー */
+
 .footer-container a:hover {
     transition: all 0.3s ease;
     color: goldenrod;
@@ -1293,29 +1335,7 @@ main {
     margin: 0;
     padding: 0;
 }
-.footer-menu-container {
-    display: flex;
-    justify-content: space-between;
-}
-.footer-menu {
-    font-family: "Oswald", sans-serif;
-    display: flex;
-    gap: 2rem;
-    font-size: 1rem;
-    font-weight: bold;
-}
 
-.footer-menu-container a {
-    color: inherit;
-    /* 親要素と同じ色にする（または任意の色に変更） */
-    text-decoration: none;
-    /*下線をなくす */
-    display: flex;
-    align-items: center;
-}
-.footer-menu span {
-    color: goldenrod;
-}
 .sns-icon {
     width: 1.2rem;
     height: 1.2rem;
