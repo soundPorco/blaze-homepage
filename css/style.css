@@ -1349,20 +1349,29 @@ main {
 /* パートナー企業ロゴ */
 .footer-partner-container {
     margin-top: 2rem;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
 }
 .footer-partner-item {
-    display: block;
-    margin: 0 auto;
+    height: 70px;
 }
 .footer-partner-item img {
-    margin: 0 auto;
-    height: 80px;
-    width: auto;
+    width: 100%;
+    height: 100%;
     object-fit: fill;
     border-radius: 1rem;
+}
+
+/* パートナー企業の詳細ページへのリンク */
+.footer-partner-link {
+    border: #ddd 1px solid;
+    color: #bbb;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
 }
 
 /* 最後のコピーライト部分 */
