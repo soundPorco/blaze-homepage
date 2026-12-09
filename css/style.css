@@ -13,7 +13,7 @@ html {
 body {
     font-family: sans-serif;
     color: #111;
-    background-color: #111;
+    background-color: #171717;
     overflow-x: hidden;
 }
 
@@ -1268,7 +1268,7 @@ main {
 /* footer全体のデザインについて
 （最下部のコピーライトは除く） */
 .footer-container {
-    padding: 3rem 5rem 2rem;
+    padding: 3rem 7rem 2rem;
     color: white;
     background-color: rgb(0, 100, 170);
 }
@@ -1326,25 +1326,63 @@ main {
     display: block;
 }
 
-/* ーーーーーーーーーーーーー
-リニューアル後
-ーーーーーーーーーーーーーー */
+/* フッターでのパートナー企業紹介 */
+.footer-partner-section {
+    background-color: rgb(50, 50, 200);
+    padding: 3rem 8rem 3rem;
+}
+/* セクションのタイトル */
+.footer-partner-title {
+    font-family: "Oswald", sans-serif;
+    font-size: 2rem;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+.footer-partner-subtitle {
+    font-family: "Oswald", sans-serif;
+    color: #ccc;
+    font-weight: bold;
+    text-align: center;
+    letter-spacing: 1px;
+}
+/* パートナー企業ロゴ */
+.footer-partner-container {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.footer-partner-item {
+    display: block;
+    margin: 0 auto;
+}
+.footer-partner-item img {
+    margin: 0 auto;
+    height: 80px;
+    width: auto;
+    object-fit: fill;
+    border-radius: 1rem;
+}
 
 /* 最後のコピーライト部分 */
-.copy {
+.footer-copy-section {
     text-align: center;
     font-size: 0.8rem;
     color: white;
     margin: 1.5rem 0;
-    background-color: #111;
+    background-color: #171717;
 }
-.copy a {
+.footer-copy-section a {
     color: inherit;
     /* 親要素と同じ色にする（または任意の色に変更） */
     text-decoration: none;
     /*下線をなくす */
 }
 
+/* ーーーーーーーーーーーーー
+リニューアル後
+ーーーーーーーーーーーーーー */
 /* ----------------------------
 メディアクエリ：スマホ対応
 ------------------------------- */
