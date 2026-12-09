@@ -1180,9 +1180,9 @@ main {
 
 /* ニュースのセクション */
 .news-section {
-    background-color: #444;
+    background-color: #f2f2f2;
+    color: #171717;
     padding: 8rem 5rem 15rem;
-    color: white;
 }
 /* .news-main {
     margin: 0 auto;
@@ -1209,7 +1209,7 @@ main {
 }
 .news-date {
     font-size: 0.8rem;
-    color: lightgray;
+    color: gray;
     font-weight: bold;
     margin-bottom: 0.2rem;
 }
@@ -1218,7 +1218,7 @@ main {
     font-weight: bold;
     margin-bottom: 0.5rem;
     padding-bottom: 0.5rem;
-    border-bottom: lightgray 3px solid;
+    border-bottom: gray 3px solid;
 }
 .news-text {
     font-size: 0.9rem;
@@ -1250,7 +1250,7 @@ main {
     margin: 1.5rem auto 0;
     text-align: center;
     width: fit-content;
-    background-color: #333;
+    background-color: #7f7f7f;
     color: white;
     font-size: 1rem;
     border-radius: 3rem;
