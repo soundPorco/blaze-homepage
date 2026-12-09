@@ -1265,12 +1265,18 @@ main {
 /* ーーーーーーーーーーーーー
 リニューアル後
 ーーーーーーーーーーーーーー */
-/* footer全体のデザインについて
-（最下部のコピーライトは除く） */
+/* footer全体のデザインについて */
 .footer-container {
-    padding: 3rem 7rem 2rem;
+    padding: 5rem 7rem 2rem;
     color: white;
     background-color: rgb(0, 100, 170);
+}
+/* blazeのロゴについて */
+.footer-logo {
+    width: 120px;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto 2rem auto;
 }
 /* 内部リンクについて */
 .footer-menu-container {
