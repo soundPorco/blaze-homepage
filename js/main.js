@@ -28,3 +28,49 @@ document.querySelectorAll(".accordion-box").forEach((box) => {
     console.log("hello");
 });
 const lightbox = GLightbox();
+
+const sliderTrack = document.querySelector(".slider-track");
+const sliderItems = document.querySelectorAll(".slider-item");
+
+function updateActiveSlide() {
+    const trackRect = sliderTrack.getBoundingClientRect();
+    const center = trackRect.left + trackRect.width / 2;
+
+    let closestItem = null;
+    let minDistance = Infinity;
+
+    sliderItems.forEach((item) => {
+        const rect = item.getBoundingClientRect();
+        const itemCenter = rect.left + rect.width / 2;
+
+        const distance = Math.abs(center - itemCenter);
+
+        if (distance < minDistance) {
+            minDistance = distance;
+            closestItem = item;
+        }
+    });
+
+    sliderItems.forEach((item) => {
+        item.classList.remove("active");
+    });
+
+    if (closestItem) {
+        closestItem.classList.add("active");
+    }
+}
+
+sliderTrack.addEventListener("scroll", updateActiveSlide);
+
+// 初期表示
+window.addEventListener("load", () => {
+    const centerItem = sliderItems[2];
+
+    centerItem.scrollIntoView({
+        behavior: "instant",
+        block: "nearest",
+        inline: "center",
+    });
+
+    updateActiveSlide();
+});
