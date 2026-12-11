@@ -518,6 +518,9 @@ main {
     display: none;
 }
 
+/* ------------------------------------
+【リニューアル】
+------------------------------------ */
 /* 施設紹介ページ */
 .labo-section {
     background-color: #f2f2f2;
@@ -540,9 +543,6 @@ main {
     font-size: clamp(0.8rem, 2.5vw, 1.4rem);
 }
 
-/* ------------------------------------
-【リニューアル】
------------------------------------- */
 .labo-outline-container {
     display: flex;
     flex-direction: column;
@@ -589,24 +589,6 @@ main {
 【リニューアル】
 ------------------------------------ */
 
-/* outlineのセクションヘッダー部分 */
-/* .outline-header {
-    color: #111;
-    font-family: "Oswald", sans-serif;
-    font-size: 3rem;
-    text-align: center;
-    margin: 0.5rem 0 0 0;
-}
-.outline-sub-header {
-    color: red;
-    font-weight: bold;
-    font-size: 1.2rem;
-    text-align: center;
-    margin: 0 0 1rem 0;
-}
-.outline-headers {
-    margin-bottom: 2rem;
-} */
 /* .labo-text {
     grid-column: 2/3;
     grid-row: 2/4;
