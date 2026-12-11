@@ -543,6 +543,50 @@ main {
     font-size: clamp(0.8rem, 2.5vw, 1.4rem);
 }
 
+/* スライダーで施設の画像を表示 */
+.labo-slider {
+    width: 100%;
+    overflow: hidden;
+    padding: 40px 0;
+}
+
+.labo-slider-wrapper::-webkit-scrollbar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.labo-slider-wrapper::-webkit-scrollbar {
+    display: none;
+}
+
+.labo-slider-item {
+    position: relative;
+    flex: 0 0 22%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 10px;
+    scroll-snap-align: center;
+    transform: scale(0.85);
+    transition: transform 0.4s ease;
+}
+
+/* 中央の画像 */
+.labo-slider-item.active {
+    transform: scale(1.15);
+}
+
+.labo-slider-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* 施設概要 */
 .labo-outline-container {
     display: flex;
     flex-direction: column;
