@@ -547,7 +547,7 @@ main {
 .labo-slider {
     width: 100%;
     overflow: hidden;
-    padding: 40px 0;
+    padding: 20px 0;
 }
 /* 画像を横並びにする */
 .labo-slider-wrapper {
@@ -556,7 +556,9 @@ main {
     flex-wrap: nowrap;
     align-items: center;
     justify-content: flex-start;
-    gap: 20px;
+
+    /* 画像の間隔 */
+    gap: 1.5rem;
 
     width: 100%;
     overflow-x: auto;
@@ -587,13 +589,6 @@ main {
     overflow: hidden;
     border-radius: 10px;
     scroll-snap-align: center;
-    transform: scale(0.85);
-    transition: transform 0.4s ease;
-}
-
-/* 中央の画像 */
-.labo-slider-item.active {
-    transform: scale(1.15);
 }
 
 .labo-slider-item img {
@@ -604,10 +599,12 @@ main {
 }
 
 /* スライダーのオーバーレイ */
-.labo-slider-overlay {
+/* オーバーレイに関してはのちに実装 */
+/* 一旦コメントアウト中 */
+
+/* .labo-slider-overlay {
     position: absolute;
     inset: 0;
-
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -634,21 +631,13 @@ main {
 
 .labo-slider-overlay span {
     font-size: 13px;
-}
+} */
 
-@media (max-width: 768px) {
-    .labo-slider-item {
-        flex-basis: 55%;
-    }
-
-    .labo-slider-item.active {
-        transform: scale(1.05);
-    }
-
+/* @media (max-width: 768px) {
     .labo-slider-track {
         gap: 12px;
     }
-}
+} */
 
 /* 施設概要 */
 .labo-outline-container {
