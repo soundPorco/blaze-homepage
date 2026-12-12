@@ -32,6 +32,7 @@ const lightbox = GLightbox();
 // スライダーの実装コード
 const laboSliderTrack = document.querySelector(".labo-slider-wrapper");
 const laboSliderItems = document.querySelectorAll(".labo-slider-item");
+const featuredImage = document.querySelector("#labo-featured-image");
 
 function updateActiveSlide() {
     const trackRect = laboSliderTrack.getBoundingClientRect();
@@ -58,6 +59,13 @@ function updateActiveSlide() {
 
     if (closestItem) {
         closestItem.classList.add("active");
+
+        const thumbnailImage = closestItem.querySelector("img");
+
+        if (thumbnailImage && featuredImage) {
+            featuredImage.src = thumbnailImage.src;
+            featuredImage.alt = thumbnailImage.alt;
+        }
     }
 }
 
