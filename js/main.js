@@ -29,17 +29,18 @@ document.querySelectorAll(".accordion-box").forEach((box) => {
 });
 const lightbox = GLightbox();
 
-const sliderTrack = document.querySelector(".slider-track");
-const sliderItems = document.querySelectorAll(".slider-item");
+// スライダーの実装コード
+const laboSliderTrack = document.querySelector(".labo-slider-wrapper");
+const laboSliderItems = document.querySelectorAll(".labo-slider-item");
 
 function updateActiveSlide() {
-    const trackRect = sliderTrack.getBoundingClientRect();
+    const trackRect = laboSliderTrack.getBoundingClientRect();
     const center = trackRect.left + trackRect.width / 2;
 
     let closestItem = null;
     let minDistance = Infinity;
 
-    sliderItems.forEach((item) => {
+    laboSliderItems.forEach((item) => {
         const rect = item.getBoundingClientRect();
         const itemCenter = rect.left + rect.width / 2;
 
@@ -51,7 +52,7 @@ function updateActiveSlide() {
         }
     });
 
-    sliderItems.forEach((item) => {
+    laboSliderItems.forEach((item) => {
         item.classList.remove("active");
     });
 
@@ -60,11 +61,11 @@ function updateActiveSlide() {
     }
 }
 
-sliderTrack.addEventListener("scroll", updateActiveSlide);
+laboSliderTrack.addEventListener("scroll", updateActiveSlide);
 
 // 初期表示
 window.addEventListener("load", () => {
-    const centerItem = sliderItems[2];
+    const centerItem = laboSliderItems[2];
 
     centerItem.scrollIntoView({
         behavior: "instant",

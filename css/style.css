@@ -566,6 +566,7 @@ main {
 
     scrollbar-width: none;
     scroll-behavior: smooth;
+    /* スクロールが止まると、画像の位置に吸着させる */
     scroll-snap-type: x mandatory;
 }
 
@@ -574,6 +575,7 @@ main {
     align-items: center;
     gap: 20px;
     overflow-x: auto;
+    /* スクロールが止まると、画像の位置に吸着させる */
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
 }
@@ -588,7 +590,20 @@ main {
     aspect-ratio: 4 / 3;
     overflow: hidden;
     border-radius: 10px;
+    /* 画像の中央を基準に止める */
     scroll-snap-align: center;
+    /* 勢いよくスクロールしても途中の画像を飛び越しにくくする */
+    scroll-snap-stop: always;
+}
+
+/* 一番目の画像と最後の画像に余白を付ける */
+/* これによって端の1枚目・5枚目も中央に止まれるようになる */
+.labo-slider-item:first-child {
+    margin-inline-start: 39%;
+}
+
+.labo-slider-item:last-child {
+    margin-inline-end: 39%;
 }
 
 .labo-slider-item img {
