@@ -1750,16 +1750,12 @@ main {
         aspect-ratio: 1/0.7;
     }
 
-    /* フッターについて */
-    .footer-menu-container {
-        flex-direction: column;
-        gap: 2rem;
-        align-items: center;
+    /* footer部分（リニューアル後） */
+    .footer-container {
+        padding: 5rem 4rem 2rem;
     }
-    .footer-menu {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 2rem;
-        margin-bottom: 2rem;
+    .footer-menu-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
     }
 }
