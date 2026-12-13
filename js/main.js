@@ -30,23 +30,30 @@ document.querySelectorAll(".accordion-box").forEach((box) => {
 const lightbox = GLightbox();
 
 // スライダーの実装コード
-const laboSliderTrack = document.querySelector(".labo-slider-wrapper");
+const laboSliderWrapper = document.querySelector(".labo-slider-wrapper");
 const laboSliderItems = document.querySelectorAll(".labo-slider-item");
 const featuredImage = document.querySelector("#labo-featured-image");
 
 function updateActiveSlide() {
-    const trackRect = laboSliderTrack.getBoundingClientRect();
-    const center = trackRect.left + trackRect.width / 2;
+    // 要素の画面上での位置やサイズを取得するメソッド
+    const wrapperRect = laboSliderWrapper.getBoundingClientRect();
+    // スクロール領域の中央の位置を計算する
+    const center = wrapperRect.left + wrapperRect.width / 2;
 
+    // スクロール領域の中央に最も近いスライドアイテムを保存する変数
     let closestItem = null;
+    // 中央との距離の最小値を保存する変数
     let minDistance = Infinity;
 
     laboSliderItems.forEach((item) => {
+        // getBoundingClientRect()メソッドを使用して、各スライドアイテムの位置とサイズを取得する
         const rect = item.getBoundingClientRect();
         const itemCenter = rect.left + rect.width / 2;
 
+        // Math.abs() は絶対値を取得するメソッド
         const distance = Math.abs(center - itemCenter);
 
+        // 中央との距離が最小のスライドアイテムを見つける
         if (distance < minDistance) {
             minDistance = distance;
             closestItem = item;
@@ -60,6 +67,7 @@ function updateActiveSlide() {
     if (closestItem) {
         closestItem.classList.add("active");
 
+        // 中央スライドアイテムのサムネイル画像を取得する
         const thumbnailImage = closestItem.querySelector("img");
 
         if (thumbnailImage && featuredImage) {
@@ -69,7 +77,7 @@ function updateActiveSlide() {
     }
 }
 
-laboSliderTrack.addEventListener("scroll", updateActiveSlide);
+laboSliderWrapper.addEventListener("scroll", updateActiveSlide);
 
 // 初期表示
 window.addEventListener("load", () => {
