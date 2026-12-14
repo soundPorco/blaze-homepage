@@ -298,9 +298,9 @@ main {
 冒頭のNEWSセクション
 ーーーーーーーーーーーーーーーーーーーー */
 .first-news-section {
-    background-color: #111;
+    background-color: #f2f2f2;
     padding: clamp(2rem, 5vw, 5rem);
-    color: white;
+    color: #171717;
 }
 
 /* NEWSセクションのヘッダー */
