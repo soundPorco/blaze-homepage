@@ -72,6 +72,7 @@ button:hover {
 .section-headers {
     border-left: #171717 3px solid;
     padding-left: 1rem;
+    text-align: left;
 }
 .section-header {
     font-family: "Oswald", sans-serif;
@@ -339,29 +340,11 @@ main {
 
 /* Aboutセクション */
 .about-section {
-    background-color: #111;
-    color: white;
+    background-color: #f2f2f2;
+    color: #171717;
     padding: 0 2rem 3rem 2rem;
     z-index: 2;
     margin-bottom: -200px;
-}
-/* aboutのセクションヘッダー部分 */
-.about-headers {
-    margin-left: 3rem;
-    text-align: left;
-
-    position: relative;
-    overflow: visible;
-    padding-bottom: 0rem; /* ノッチ分のスペースを確保 */
-}
-
-.about-header {
-    font-family: "Oswald", sans-serif;
-    font-size: 2.5rem;
-}
-.about-sub-header {
-    font-weight: bold;
-    font-size: 1rem;
 }
 
 /* aboutの共通設定 */
