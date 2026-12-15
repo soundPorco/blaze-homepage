@@ -840,27 +840,43 @@ main {
 
 .class-section {
     background-color: #f2f2f2;
-    padding: 0 0 8rem;
+    color: #171717;
+    padding: 3rem clamp(3rem, 10vw, 18%);
+    text-align: left;
 }
-
-/* classのセクションヘッダー部分 */
-/* .class-header {
+.class-container {
+    margin: 2rem 0;
+    display: flex;
+    flex-direction: column;
+}
+.class-item {
+    padding: 0 1rem 1rem;
+    border-bottom: #ccc 0.3px solid;
+}
+.class-item-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+}
+.class-item-title {
+    text-align: center;
+}
+.class-item-title h2 {
     font-family: "Oswald", sans-serif;
-    font-size: 3rem;
-    text-align: center;
-    margin-top: 2rem;
-}
-.class-sub-header {
-    color: gold;
+    font-size: 2rem;
     font-weight: bold;
-    font-size: 1.2rem;
-    text-align: center;
-    margin-bottom: 2rem;
+    line-height: 0.7;
 }
-.class-main {
-    padding: 5rem 2rem 0;
-    border: none;
-} */
+.class-item-title p {
+    font-size: 0.8rem;
+}
+.class-item-description {
+    color: red;
+    font-size: 0.8rem;
+}
 
 /* アコーディオンタイプのcss */
 
@@ -1004,8 +1020,6 @@ main {
 
 /* .time&tuition-sectionについて  */
 .time-tuition-section {
-    /* background-image: url("../images/logo-back-img.png");
-    background-size: cover; */
     background-color: #f2f2f2;
 }
 .tuition-header,
