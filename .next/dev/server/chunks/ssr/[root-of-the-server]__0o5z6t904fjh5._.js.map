@@ -2,5 +2,5 @@
   "version": 3,
   "sources": [],
   "sections": [
-    {"offset": {"line": 7, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":""}}]
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///Users/mizukamikeizo/Desktop/%E5%88%B6%E4%BD%9C%E7%89%A9/blaze-homepage/app/page.jsx"],"sourcesContent":["export default function Home() {\n    return (\n        <main>\n            <h1>BLAZE BASKETBALL SCHOOL</h1>\n            <p>Next.jsへの移行テスト</p>\n        </main>\n    );\n}\n"],"names":["Home"],"mappings":";;;;;;AAAe,SAASA;IACpB,qBACI,8OAAC;;0BACG,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;0BAAE;;;;;;;;;;;;AAGf"}}]
 }
