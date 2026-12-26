@@ -1,6 +1,0 @@
-{"timestamp":"00:00:01.055","source":"Server","level":"LOG","message":""}
-{"timestamp":"00:00:11.900","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/page\""}
-{"timestamp":"00:00:11.904","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/page\""}
-{"timestamp":"00:00:12.578","source":"Browser","level":"ERROR","message":"Uncaught Error: The default export is not a React Component in \"/page\""}
-{"timestamp":"00:00:12.578","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: The default export is not a React Component in \\\"/page\\\"\\u001b[39m\""}
-{"timestamp":"00:03:05.243","source":"Server","level":"LOG","message":"✓ Compiled in 361ms"}
