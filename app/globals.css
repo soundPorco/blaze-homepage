@@ -1,0 +1,33 @@
+/* style.css の共通デザイン値。各ページの色や幅を揃える際に使用する。 */
+:root {
+    /* ページ外周の背景と基本の文字色 */
+    --color-page-background: #f2f2f2;
+    --color-text-primary: #171717;
+
+    /* 複数セクションで使われる明るい面と、BLAZEのアクセントカラー */
+    --color-brand: #0064aa;
+
+    /* 共通の本文フォント */
+    --font-family-base: sans-serif;
+
+    /* style.css で繰り返し使われているコンテンツ幅 */
+    --content-width: clamp(300px, 80%, 1000px);
+    --content-width-narrow: clamp(300px, 70%, 1000px);
+    --content-max-width: 1000px;
+}
+
+/* リセットCSS */
+* {
+    box-sizing: border-box;
+}
+
+/* 全体のCSS */
+html {
+    font-size: clamp(12px, 1.2vw, 16px);
+}
+
+body {
+    font-family: var(--font-family-base);
+    color: var(--color-text-primary);
+    background-color: var(--color-page-background);
+}
