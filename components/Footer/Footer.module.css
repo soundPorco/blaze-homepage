@@ -61,7 +61,6 @@
 }
 .footer-sns a {
     display: inline-flex;
-    text-decoration: none;
     line-height: 0;
 }
 .footer-sns img {
@@ -123,12 +122,6 @@
     color: white;
     margin: 1.5rem 0;
     background-color: #171717;
-}
-.footer-copy-section a {
-    color: inherit;
-    /* 親要素と同じ色にする（または任意の色に変更） */
-    text-decoration: none;
-    /*下線をなくす */
 }
 
 /* ーーーーーーーーーーーーー

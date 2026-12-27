@@ -1,5 +1,7 @@
 import "./globals.css";
 
+import Footer from "../components/Footer/Footer";
+
 export const metadata = {
     title: "BLAZE BASKETBALL SCHOOL",
     description: "徳島のバスケットボールスクール BLAZE BASKETBALL SCHOOL",
@@ -8,7 +10,10 @@ export const metadata = {
 export default function RootLayout({ children }) {
     return (
         <html lang="ja">
-            <body>{children}</body>
+            <body>
+                {children}
+                <Footer />
+            </body>
         </html>
     );
 }
