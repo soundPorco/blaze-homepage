@@ -15,7 +15,7 @@ export default function Footer() {
                 <div className={styles["footer-menu-container"]}>
                     <a href="https://blaze-basketball.com/index.html#mv-space">
                         {/* <!-- 三角形 --> */}
-                        <span className={styles["material-symbols-outlined"]}>
+                        <span className={"material-symbols-outlined"}>
                             arrow_right
                         </span>
                         {/* <!-- テキスト --> */}
@@ -26,7 +26,7 @@ export default function Footer() {
                     </a>
                     <a href="https://blaze-basketball.com/index.html#about-space">
                         {/* <!-- 三角形 --> */}
-                        <span className={styles["material-symbols-outlined"]}>
+                        <span className={"material-symbols-outlined"}>
                             arrow_right
                         </span>
                         {/* <!-- テキスト --> */}
@@ -37,7 +37,7 @@ export default function Footer() {
                     </a>
                     <a href="https://blaze-basketball.com/index.html#info-space">
                         {/* <!-- 三角形 --> */}
-                        <span className={styles["material-symbols-outlined"]}>
+                        <span className={"material-symbols-outlined"}>
                             arrow_right
                         </span>
                         {/* <!-- テキスト --> */}
@@ -48,7 +48,7 @@ export default function Footer() {
                     </a>
                     <a href="https://blaze-basketball.com/index.html#place-space">
                         {/* <!-- 三角形 --> */}
-                        <span className={styles["material-symbols-outlined"]}>
+                        <span className={"material-symbols-outlined"}>
                             arrow_right
                         </span>
                         {/* <!-- テキスト --> */}
@@ -59,7 +59,7 @@ export default function Footer() {
                     </a>
                     <a href="https://blaze-basketball.com/index.html#class-space">
                         {/* <!-- 三角形 --> */}
-                        <span className={styles["material-symbols-outlined"]}>
+                        <span className={"material-symbols-outlined"}>
                             arrow_right
                         </span>
                         {/* <!-- テキスト --> */}
@@ -70,7 +70,7 @@ export default function Footer() {
                     </a>
                     <a href="https://blaze-basketball.com/index.html#mv-space">
                         {/* <!-- 三角形 --> */}
-                        <span className={styles["material-symbols-outlined"]}>
+                        <span className={"material-symbols-outlined"}>
                             arrow_right
                         </span>
                         {/* <!-- テキスト --> */}
@@ -81,7 +81,7 @@ export default function Footer() {
                     </a>
                     <a href="https://blaze-basketball.com/voices.html">
                         {/* <!-- 三角形 --> */}
-                        <span className={styles["material-symbols-outlined"]}>
+                        <span className={"material-symbols-outlined"}>
                             arrow_right
                         </span>
                         {/* <!-- テキスト --> */}
@@ -92,7 +92,7 @@ export default function Footer() {
                     </a>
                     <a href="https://blaze-basketball.com/questions.html">
                         {/* <!-- 三角形 --> */}
-                        <span className={styles["material-symbols-outlined"]}>
+                        <span className={"material-symbols-outlined"}>
                             arrow_right
                         </span>
                         {/* <!-- テキスト --> */}
@@ -103,7 +103,7 @@ export default function Footer() {
                     </a>
                     <a href="https://blaze-basketball.com/index.html#mv-space">
                         {/* <!-- 三角形 --> */}
-                        <span className={styles["material-symbols-outlined"]}>
+                        <span className={"material-symbols-outlined"}>
                             arrow_right
                         </span>
                         {/* <!-- テキスト --> */}
@@ -114,7 +114,7 @@ export default function Footer() {
                     </a>
                     <a href="https://blaze-basketball.com/index.html#mv-space">
                         {/* <!-- 三角形 --> */}
-                        <span className={styles["material-symbols-outlined"]}>
+                        <span className={"material-symbols-outlined"}>
                             arrow_right
                         </span>
                         {/* <!-- テキスト --> */}
@@ -125,7 +125,7 @@ export default function Footer() {
                     </a>
                     <a href="https://blaze-basketball.com/index.html#mv-space">
                         {/* <!-- 三角形 --> */}
-                        <span className={styles["material-symbols-outlined"]}>
+                        <span className={"material-symbols-outlined"}>
                             arrow_right
                         </span>
                         {/* <!-- テキスト --> */}
