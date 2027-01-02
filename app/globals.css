@@ -13,7 +13,7 @@
     --font-family-base: sans-serif;
 
     /* style.css で繰り返し使われているコンテンツ幅 */
-    --content-width: clamp(300px, 70%, 1000px);
+    --content-width: clamp(300px, 80%, 1000px);
     --content-max-width: 1000px;
 }
 
@@ -42,8 +42,29 @@ a {
     text-decoration: none;
 }
 
+/* メインコンテナの設定 */
 .main-container {
     max-width: var(--content-width);
     margin: 0 auto;
     padding: 0;
+}
+
+/* sectionヘッダーの設定 */
+.section-headers {
+    border-left: #171717 3px solid;
+    padding-left: 1rem;
+    text-align: left;
+}
+
+.section-header {
+    font-family: "Oswald", sans-serif;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--color-text-primary);
+}
+
+.section-sub-header {
+    font-weight: bold;
+    margin: 0 0 0 0.5rem;
+    color: var(--color-text-primary);
 }
