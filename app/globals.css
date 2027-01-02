@@ -20,11 +20,14 @@
 /* リセットCSS */
 * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 /* 全体のCSS */
 html {
     font-size: clamp(12px, 1.2vw, 16px);
+    overscroll-behavior-y: none;
 }
 
 body {
